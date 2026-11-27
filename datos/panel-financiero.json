@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-11-27T22:21:40.552Z",
+  "actualizado": "2026-11-27T22:22:43.633Z",
   "tasas": {
     "usd": 926.3592,
     "eur": 1016.86449384,
@@ -95,6 +95,19 @@
       "proveedorId": 1,
       "costo": 24.7,
       "precio": 30.41,
+      "iva": 0,
+      "stock": 0,
+      "minimo": 0,
+      "creado": "2026-11-27"
+    },
+    {
+      "sku": "290178",
+      "nombre": "Consul",
+      "categoria": "Cigarrillos",
+      "unidad": "Paquete",
+      "proveedorId": 1,
+      "costo": 11.62,
+      "precio": 14.3,
       "iva": 0,
       "stock": 0,
       "minimo": 0,
