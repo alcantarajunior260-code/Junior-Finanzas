@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-11-27T22:05:14.491Z",
+  "actualizado": "2026-11-27T22:10:53.824Z",
   "tasas": {
     "usd": 926.3592,
     "eur": 1016.86449384,
@@ -21,7 +21,21 @@
       "creado": "2026-11-27"
     }
   ],
-  "productos": [],
+  "productos": [
+    {
+      "sku": "200162",
+      "nombre": "Belmont B20",
+      "categoria": "Cigarrillos",
+      "unidad": "Paquete",
+      "proveedorId": 1,
+      "costo": 21.45,
+      "precio": 26.4,
+      "iva": 0,
+      "stock": 0,
+      "minimo": 0,
+      "creado": "2026-11-27"
+    }
+  ],
   "compras": [],
   "clientes": [],
   "facturas": []
