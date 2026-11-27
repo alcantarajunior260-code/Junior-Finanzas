@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-11-27T22:35:03.833Z",
+  "actualizado": "2026-11-27T22:38:49.011Z",
   "tasas": {
     "usd": 926.3592,
     "eur": 1016.86449384,
@@ -160,6 +160,15 @@
       ]
     }
   ],
-  "clientes": [],
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Mari Uscategui",
+      "rif": "V0000001",
+      "telefono": "+58 416-3269816",
+      "direccion": "El Carmen",
+      "creado": "2026-11-27"
+    }
+  ],
   "facturas": []
 }
