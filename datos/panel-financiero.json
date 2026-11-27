@@ -1,0 +1,2190 @@
+{
+  "formato": "panel-financiero",
+  "version": 2,
+  "actualizado": "2026-11-27T18:48:11.114Z",
+  "tasas": {
+    "usd": 926.3592,
+    "eur": 1016.86449384,
+    "fecha": "2026-11-27",
+    "fuente": "bcv.today (copia automática del BCV)"
+  },
+  "proveedores": [
+    {
+      "id": 1,
+      "nombre": "Distribuidora Andina C.A.",
+      "rif": "J-30000547-9",
+      "contacto": "Carlos Méndez",
+      "telefono": "0274-2631100",
+      "correo": "ventas1@proveedor.example",
+      "direccion": "Mérida, Av. Las Américas",
+      "credito": 15,
+      "creado": "2026-01-31"
+    },
+    {
+      "id": 2,
+      "nombre": "Importadora Caribe",
+      "rif": "J-32892372-2",
+      "contacto": "Ana Lucía Torres",
+      "telefono": "0212-9520044",
+      "correo": "ventas2@proveedor.example",
+      "direccion": "Caracas, La Yaguara",
+      "credito": 30,
+      "creado": "2026-02-20"
+    },
+    {
+      "id": 3,
+      "nombre": "Alimentos del Centro",
+      "rif": "J-37293705-5",
+      "contacto": "José Rangel",
+      "telefono": "0241-8235510",
+      "correo": "ventas3@proveedor.example",
+      "direccion": "Valencia, Zona Industrial Sur",
+      "credito": 15,
+      "creado": "2026-03-12"
+    },
+    {
+      "id": 4,
+      "nombre": "Ferretería La Unión",
+      "rif": "J-33293122-7",
+      "contacto": "Pedro Salas",
+      "telefono": "0274-2527733",
+      "correo": "ventas4@proveedor.example",
+      "direccion": "Mérida, Calle 26",
+      "credito": 0,
+      "creado": "2026-04-01"
+    },
+    {
+      "id": 5,
+      "nombre": "Papelera Nacional",
+      "rif": "J-37550747-5",
+      "contacto": "Mariela Contreras",
+      "telefono": "0251-2690021",
+      "correo": "ventas5@proveedor.example",
+      "direccion": "Barquisimeto, Av. Lara",
+      "credito": 30,
+      "creado": "2026-04-21"
+    },
+    {
+      "id": 6,
+      "nombre": "Químicos Orinoco",
+      "rif": "J-36845144-6",
+      "contacto": "Rafael Guzmán",
+      "telefono": "0286-9511820",
+      "correo": "ventas6@proveedor.example",
+      "direccion": "Puerto Ordaz, Unare II",
+      "credito": 7,
+      "creado": "2026-05-11"
+    }
+  ],
+  "productos": [
+    {
+      "sku": "P100",
+      "nombre": "Harina de maíz 1 kg",
+      "categoria": "Víveres",
+      "unidad": "Paquete",
+      "proveedorId": 3,
+      "minimo": 85,
+      "stock": 136,
+      "costo": 4.89,
+      "precio": 6.6,
+      "iva": 16
+    },
+    {
+      "sku": "P101",
+      "nombre": "Aceite vegetal 1 L",
+      "categoria": "Víveres",
+      "unidad": "Unidad",
+      "proveedorId": 3,
+      "minimo": 24,
+      "stock": 49,
+      "costo": 11.07,
+      "precio": 14.94,
+      "iva": 8
+    },
+    {
+      "sku": "P102",
+      "nombre": "Arroz 1 kg",
+      "categoria": "Víveres",
+      "unidad": "Paquete",
+      "proveedorId": 6,
+      "minimo": 29,
+      "stock": 45,
+      "costo": 8.68,
+      "precio": 11.72,
+      "iva": 16
+    },
+    {
+      "sku": "P103",
+      "nombre": "Azúcar 1 kg",
+      "categoria": "Víveres",
+      "unidad": "Paquete",
+      "proveedorId": 6,
+      "minimo": 66,
+      "stock": 57,
+      "costo": 14.27,
+      "precio": 19.26,
+      "iva": 8
+    },
+    {
+      "sku": "P104",
+      "nombre": "Café molido 250 g",
+      "categoria": "Víveres",
+      "unidad": "Paquete",
+      "proveedorId": 1,
+      "minimo": 86,
+      "stock": 60,
+      "costo": 6.15,
+      "precio": 8.3,
+      "iva": 16
+    },
+    {
+      "sku": "P105",
+      "nombre": "Pasta larga 500 g",
+      "categoria": "Víveres",
+      "unidad": "Paquete",
+      "proveedorId": 4,
+      "minimo": 43,
+      "stock": 71,
+      "costo": 14.62,
+      "precio": 19.74,
+      "iva": 8
+    },
+    {
+      "sku": "P106",
+      "nombre": "Atún en lata",
+      "categoria": "Víveres",
+      "unidad": "Unidad",
+      "proveedorId": 4,
+      "minimo": 24,
+      "stock": 28,
+      "costo": 5.33,
+      "precio": 7.2,
+      "iva": 16
+    },
+    {
+      "sku": "P107",
+      "nombre": "Leche en polvo 400 g",
+      "categoria": "Víveres",
+      "unidad": "Paquete",
+      "proveedorId": 1,
+      "minimo": 35,
+      "stock": 29,
+      "costo": 14.23,
+      "precio": 19.21,
+      "iva": 8
+    },
+    {
+      "sku": "P108",
+      "nombre": "Jabón de baño",
+      "categoria": "Higiene personal",
+      "unidad": "Unidad",
+      "proveedorId": 4,
+      "minimo": 73,
+      "stock": 30,
+      "costo": 14.44,
+      "precio": 19.49,
+      "iva": 16
+    },
+    {
+      "sku": "P109",
+      "nombre": "Detergente 1 kg",
+      "categoria": "Limpieza",
+      "unidad": "Paquete",
+      "proveedorId": 3,
+      "minimo": 42,
+      "stock": 32,
+      "costo": 6.6,
+      "precio": 8.91,
+      "iva": 16
+    },
+    {
+      "sku": "P110",
+      "nombre": "Papel higiénico x4",
+      "categoria": "Higiene personal",
+      "unidad": "Unidad",
+      "proveedorId": 6,
+      "minimo": 69,
+      "stock": 72,
+      "costo": 4.77,
+      "precio": 6.44,
+      "iva": 8
+    },
+    {
+      "sku": "P111",
+      "nombre": "Cloro 1 L",
+      "categoria": "Limpieza",
+      "unidad": "Unidad",
+      "proveedorId": 4,
+      "minimo": 70,
+      "stock": 81,
+      "costo": 10.38,
+      "precio": 14.01,
+      "iva": 16
+    },
+    {
+      "sku": "P112",
+      "nombre": "Margarina 500 g",
+      "categoria": "Víveres",
+      "unidad": "Paquete",
+      "proveedorId": 5,
+      "minimo": 95,
+      "stock": 57,
+      "costo": 7.05,
+      "precio": 9.52,
+      "iva": 16
+    },
+    {
+      "sku": "P113",
+      "nombre": "Sal 1 kg",
+      "categoria": "Víveres",
+      "unidad": "Paquete",
+      "proveedorId": 3,
+      "minimo": 48,
+      "stock": 86,
+      "costo": 6.13,
+      "precio": 8.28,
+      "iva": 8
+    },
+    {
+      "sku": "P114",
+      "nombre": "Salsa de tomate",
+      "categoria": "Víveres",
+      "unidad": "Unidad",
+      "proveedorId": 1,
+      "minimo": 28,
+      "stock": 26,
+      "costo": 12.97,
+      "precio": 17.51,
+      "iva": 0
+    },
+    {
+      "sku": "P115",
+      "nombre": "Mayonesa 445 g",
+      "categoria": "Víveres",
+      "unidad": "Paquete",
+      "proveedorId": 2,
+      "minimo": 26,
+      "stock": 37,
+      "costo": 15.45,
+      "precio": 20.86,
+      "iva": 0
+    },
+    {
+      "sku": "P116",
+      "nombre": "Galletas de soda",
+      "categoria": "Víveres",
+      "unidad": "Unidad",
+      "proveedorId": 1,
+      "minimo": 56,
+      "stock": 116,
+      "costo": 9.8,
+      "precio": 13.23,
+      "iva": 8
+    },
+    {
+      "sku": "P117",
+      "nombre": "Avena 400 g",
+      "categoria": "Víveres",
+      "unidad": "Paquete",
+      "proveedorId": 6,
+      "minimo": 91,
+      "stock": 156,
+      "costo": 13.89,
+      "precio": 18.75,
+      "iva": 8
+    },
+    {
+      "sku": "P118",
+      "nombre": "Frijoles negros 500 g",
+      "categoria": "Víveres",
+      "unidad": "Paquete",
+      "proveedorId": 1,
+      "minimo": 20,
+      "stock": 1,
+      "costo": 4.98,
+      "precio": 6.72,
+      "iva": 16
+    },
+    {
+      "sku": "P119",
+      "nombre": "Lentejas 500 g",
+      "categoria": "Víveres",
+      "unidad": "Paquete",
+      "proveedorId": 3,
+      "minimo": 38,
+      "stock": 59,
+      "costo": 11.88,
+      "precio": 16.04,
+      "iva": 8
+    },
+    {
+      "sku": "P120",
+      "nombre": "Servilletas x100",
+      "categoria": "Hogar",
+      "unidad": "Unidad",
+      "proveedorId": 3,
+      "minimo": 90,
+      "stock": 181,
+      "costo": 4.79,
+      "precio": 6.47,
+      "iva": 0
+    },
+    {
+      "sku": "P121",
+      "nombre": "Bolsas de basura",
+      "categoria": "Hogar",
+      "unidad": "Unidad",
+      "proveedorId": 6,
+      "minimo": 59,
+      "stock": 85,
+      "costo": 1.54,
+      "precio": 2.08,
+      "iva": 8
+    },
+    {
+      "sku": "P122",
+      "nombre": "Cepillo dental",
+      "categoria": "Higiene personal",
+      "unidad": "Unidad",
+      "proveedorId": 2,
+      "minimo": 21,
+      "stock": 45,
+      "costo": 14.1,
+      "precio": 19.04,
+      "iva": 16
+    },
+    {
+      "sku": "P123",
+      "nombre": "Crema dental",
+      "categoria": "Higiene personal",
+      "unidad": "Unidad",
+      "proveedorId": 2,
+      "minimo": 74,
+      "stock": 37,
+      "costo": 5.23,
+      "precio": 7.06,
+      "iva": 16
+    }
+  ],
+  "compras": [
+    {
+      "id": 1,
+      "fecha": "2026-11-26",
+      "proveedorId": 1,
+      "proveedor": "Distribuidora Andina C.A.",
+      "factura": "C-1200",
+      "items": [
+        {
+          "sku": "P116",
+          "nombre": "Galletas de soda",
+          "cant": 148,
+          "costo": 9.8,
+          "iva": 8
+        },
+        {
+          "sku": "P111",
+          "nombre": "Cloro 1 L",
+          "cant": 25,
+          "costo": 10.38,
+          "iva": 16
+        },
+        {
+          "sku": "P102",
+          "nombre": "Arroz 1 kg",
+          "cant": 185,
+          "costo": 8.68,
+          "iva": 16
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "fecha": "2026-11-09",
+      "proveedorId": 3,
+      "proveedor": "Alimentos del Centro",
+      "factura": "C-1207",
+      "items": [
+        {
+          "sku": "P100",
+          "nombre": "Harina de maíz 1 kg",
+          "cant": 178,
+          "costo": 4.89,
+          "iva": 16
+        },
+        {
+          "sku": "P120",
+          "nombre": "Servilletas x100",
+          "cant": 198,
+          "costo": 4.79,
+          "iva": 0
+        },
+        {
+          "sku": "P122",
+          "nombre": "Cepillo dental",
+          "cant": 157,
+          "costo": 14.1,
+          "iva": 16
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "fecha": "2026-11-21",
+      "proveedorId": 4,
+      "proveedor": "Ferretería La Unión",
+      "factura": "C-1214",
+      "items": [
+        {
+          "sku": "P121",
+          "nombre": "Bolsas de basura",
+          "cant": 91,
+          "costo": 1.54,
+          "iva": 8
+        },
+        {
+          "sku": "P105",
+          "nombre": "Pasta larga 500 g",
+          "cant": 92,
+          "costo": 14.62,
+          "iva": 8
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "fecha": "2026-11-18",
+      "proveedorId": 3,
+      "proveedor": "Alimentos del Centro",
+      "factura": "C-1221",
+      "items": [
+        {
+          "sku": "P117",
+          "nombre": "Avena 400 g",
+          "cant": 80,
+          "costo": 13.89,
+          "iva": 8
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "fecha": "2026-11-22",
+      "proveedorId": 4,
+      "proveedor": "Ferretería La Unión",
+      "factura": "C-1228",
+      "items": [
+        {
+          "sku": "P123",
+          "nombre": "Crema dental",
+          "cant": 198,
+          "costo": 5.23,
+          "iva": 16
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "fecha": "2026-11-04",
+      "proveedorId": 6,
+      "proveedor": "Químicos Orinoco",
+      "factura": "C-1235",
+      "items": [
+        {
+          "sku": "P104",
+          "nombre": "Café molido 250 g",
+          "cant": 136,
+          "costo": 6.15,
+          "iva": 16
+        },
+        {
+          "sku": "P103",
+          "nombre": "Azúcar 1 kg",
+          "cant": 109,
+          "costo": 14.27,
+          "iva": 8
+        },
+        {
+          "sku": "P113",
+          "nombre": "Sal 1 kg",
+          "cant": 158,
+          "costo": 6.13,
+          "iva": 8
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "fecha": "2026-11-14",
+      "proveedorId": 4,
+      "proveedor": "Ferretería La Unión",
+      "factura": "C-1242",
+      "items": [
+        {
+          "sku": "P110",
+          "nombre": "Papel higiénico x4",
+          "cant": 49,
+          "costo": 4.77,
+          "iva": 8
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "fecha": "2026-11-13",
+      "proveedorId": 1,
+      "proveedor": "Distribuidora Andina C.A.",
+      "factura": "C-1249",
+      "items": [
+        {
+          "sku": "P112",
+          "nombre": "Margarina 500 g",
+          "cant": 156,
+          "costo": 7.05,
+          "iva": 16
+        },
+        {
+          "sku": "P108",
+          "nombre": "Jabón de baño",
+          "cant": 155,
+          "costo": 14.44,
+          "iva": 16
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "fecha": "2026-11-19",
+      "proveedorId": 4,
+      "proveedor": "Ferretería La Unión",
+      "factura": "C-1256",
+      "items": [
+        {
+          "sku": "P104",
+          "nombre": "Café molido 250 g",
+          "cant": 150,
+          "costo": 6.15,
+          "iva": 16
+        },
+        {
+          "sku": "P106",
+          "nombre": "Atún en lata",
+          "cant": 62,
+          "costo": 5.33,
+          "iva": 16
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "fecha": "2026-11-16",
+      "proveedorId": 6,
+      "proveedor": "Químicos Orinoco",
+      "factura": "C-1263",
+      "items": [
+        {
+          "sku": "P118",
+          "nombre": "Frijoles negros 500 g",
+          "cant": 168,
+          "costo": 4.98,
+          "iva": 16
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "fecha": "2026-11-03",
+      "proveedorId": 1,
+      "proveedor": "Distribuidora Andina C.A.",
+      "factura": "C-1270",
+      "items": [
+        {
+          "sku": "P123",
+          "nombre": "Crema dental",
+          "cant": 24,
+          "costo": 5.23,
+          "iva": 16
+        },
+        {
+          "sku": "P118",
+          "nombre": "Frijoles negros 500 g",
+          "cant": 128,
+          "costo": 4.98,
+          "iva": 16
+        },
+        {
+          "sku": "P117",
+          "nombre": "Avena 400 g",
+          "cant": 181,
+          "costo": 13.89,
+          "iva": 8
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "fecha": "2026-11-24",
+      "proveedorId": 1,
+      "proveedor": "Distribuidora Andina C.A.",
+      "factura": "C-1277",
+      "items": [
+        {
+          "sku": "P102",
+          "nombre": "Arroz 1 kg",
+          "cant": 35,
+          "costo": 8.68,
+          "iva": 16
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "fecha": "2026-11-11",
+      "proveedorId": 3,
+      "proveedor": "Alimentos del Centro",
+      "factura": "C-1284",
+      "items": [
+        {
+          "sku": "P104",
+          "nombre": "Café molido 250 g",
+          "cant": 44,
+          "costo": 6.15,
+          "iva": 16
+        },
+        {
+          "sku": "P116",
+          "nombre": "Galletas de soda",
+          "cant": 63,
+          "costo": 9.8,
+          "iva": 8
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "fecha": "2026-11-01",
+      "proveedorId": 1,
+      "proveedor": "Distribuidora Andina C.A.",
+      "factura": "C-1291",
+      "items": [
+        {
+          "sku": "P116",
+          "nombre": "Galletas de soda",
+          "cant": 159,
+          "costo": 9.8,
+          "iva": 8
+        },
+        {
+          "sku": "P109",
+          "nombre": "Detergente 1 kg",
+          "cant": 94,
+          "costo": 6.6,
+          "iva": 16
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "fecha": "2026-11-21",
+      "proveedorId": 4,
+      "proveedor": "Ferretería La Unión",
+      "factura": "C-1298",
+      "items": [
+        {
+          "sku": "P123",
+          "nombre": "Crema dental",
+          "cant": 47,
+          "costo": 5.23,
+          "iva": 16
+        },
+        {
+          "sku": "P122",
+          "nombre": "Cepillo dental",
+          "cant": 111,
+          "costo": 14.1,
+          "iva": 16
+        },
+        {
+          "sku": "P102",
+          "nombre": "Arroz 1 kg",
+          "cant": 57,
+          "costo": 8.68,
+          "iva": 16
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "fecha": "2026-11-23",
+      "proveedorId": 4,
+      "proveedor": "Ferretería La Unión",
+      "factura": "C-1305",
+      "items": [
+        {
+          "sku": "P106",
+          "nombre": "Atún en lata",
+          "cant": 136,
+          "costo": 5.33,
+          "iva": 16
+        }
+      ]
+    }
+  ],
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Abastos El Sol C.A.",
+      "rif": "J-19612653-9"
+    },
+    {
+      "id": 2,
+      "nombre": "Bodegón Los Andes",
+      "rif": "J-11504627-4"
+    },
+    {
+      "id": 3,
+      "nombre": "Inversiones Mérida 2000",
+      "rif": "J-16289050-0"
+    },
+    {
+      "id": 4,
+      "nombre": "Comercial Rivas",
+      "rif": "J-10123059-4"
+    },
+    {
+      "id": 5,
+      "nombre": "Supermercado La Estrella",
+      "rif": "J-11826898-2"
+    },
+    {
+      "id": 6,
+      "nombre": "María González",
+      "rif": "V-28481319"
+    },
+    {
+      "id": 7,
+      "nombre": "Luis Pérez",
+      "rif": "V-25549191"
+    },
+    {
+      "id": 8,
+      "nombre": "Farmacia Santa Rita",
+      "rif": "J-25278676-4"
+    },
+    {
+      "id": 9,
+      "nombre": "Distribuidora Oriente",
+      "rif": "J-27098782-9"
+    },
+    {
+      "id": 10,
+      "nombre": "Panadería Doña Rosa",
+      "rif": "J-26019112-6"
+    },
+    {
+      "id": 11,
+      "nombre": "Víveres Don Pedro",
+      "rif": "J-21443264-3"
+    },
+    {
+      "id": 12,
+      "nombre": "Cantina Universitaria",
+      "rif": "J-18140056-4"
+    },
+    {
+      "id": 13,
+      "nombre": "Hotel Sierra Nevada",
+      "rif": "J-19896551-5"
+    },
+    {
+      "id": 14,
+      "nombre": "Restaurante El Fogón",
+      "rif": "J-24435252-6"
+    }
+  ],
+  "facturas": [
+    {
+      "num": "F-5045",
+      "fecha": "2026-11-27",
+      "clienteId": 9,
+      "items": [
+        {
+          "sku": "P116",
+          "desc": "Galletas de soda",
+          "cant": 31,
+          "precio": 13.23,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P109",
+          "desc": "Detergente 1 kg",
+          "cant": 38,
+          "precio": 8.91,
+          "iva": 16,
+          "dto": 0
+        },
+        {
+          "sku": "P108",
+          "desc": "Jabón de baño",
+          "cant": 3,
+          "precio": 19.49,
+          "iva": 16,
+          "dto": 5
+        }
+      ],
+      "dto": 0,
+      "pagada": false,
+      "pagos": [
+        {
+          "fecha": "2026-11-27",
+          "monto": 360.05,
+          "metodo": "Transferencia",
+          "ref": "TR-1044",
+          "recibo": "PG-0025"
+        }
+      ]
+    },
+    {
+      "num": "F-5041",
+      "fecha": "2026-11-27",
+      "clienteId": 3,
+      "items": [
+        {
+          "sku": "P103",
+          "desc": "Azúcar 1 kg",
+          "cant": 16,
+          "precio": 19.26,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false,
+      "pagos": [
+        {
+          "fecha": "2026-11-27",
+          "monto": 133.13,
+          "metodo": "Transferencia",
+          "ref": "TR-1040",
+          "recibo": "PG-0022"
+        }
+      ]
+    },
+    {
+      "num": "F-5009",
+      "fecha": "2026-11-27",
+      "clienteId": 2,
+      "items": [
+        {
+          "sku": "P106",
+          "desc": "Atún en lata",
+          "cant": 9,
+          "precio": 7.2,
+          "iva": 16,
+          "dto": 5
+        },
+        {
+          "sku": "P111",
+          "desc": "Cloro 1 L",
+          "cant": 24,
+          "precio": 14.01,
+          "iva": 16,
+          "dto": 5
+        },
+        {
+          "sku": "P107",
+          "desc": "Leche en polvo 400 g",
+          "cant": 21,
+          "precio": 19.21,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5036",
+      "fecha": "2026-11-26",
+      "clienteId": 10,
+      "items": [
+        {
+          "sku": "P116",
+          "desc": "Galletas de soda",
+          "cant": 26,
+          "precio": 13.23,
+          "iva": 8,
+          "dto": 5
+        },
+        {
+          "sku": "P107",
+          "desc": "Leche en polvo 400 g",
+          "cant": 32,
+          "precio": 19.21,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P100",
+          "desc": "Harina de maíz 1 kg",
+          "cant": 24,
+          "precio": 6.6,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5028",
+      "fecha": "2026-11-26",
+      "clienteId": 1,
+      "items": [
+        {
+          "sku": "P118",
+          "desc": "Frijoles negros 500 g",
+          "cant": 2,
+          "precio": 6.72,
+          "iva": 16,
+          "dto": 0
+        },
+        {
+          "sku": "P121",
+          "desc": "Bolsas de basura",
+          "cant": 32,
+          "precio": 2.08,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false,
+      "pagos": [
+        {
+          "fecha": "2026-11-27",
+          "monto": 34.99,
+          "metodo": "Transferencia",
+          "ref": "TR-1027",
+          "recibo": "PG-0016"
+        }
+      ]
+    },
+    {
+      "num": "F-5032",
+      "fecha": "2026-11-25",
+      "clienteId": 11,
+      "items": [
+        {
+          "sku": "P105",
+          "desc": "Pasta larga 500 g",
+          "cant": 4,
+          "precio": 19.74,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P110",
+          "desc": "Papel higiénico x4",
+          "cant": 7,
+          "precio": 6.44,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5006",
+      "fecha": "2026-11-24",
+      "clienteId": 4,
+      "items": [
+        {
+          "sku": "P114",
+          "desc": "Salsa de tomate",
+          "cant": 33,
+          "precio": 17.51,
+          "iva": 0,
+          "dto": 0
+        },
+        {
+          "sku": "P117",
+          "desc": "Avena 400 g",
+          "cant": 25,
+          "precio": 18.75,
+          "iva": 8,
+          "dto": 5
+        }
+      ],
+      "dto": 0,
+      "pagada": false,
+      "pagos": [
+        {
+          "fecha": "2026-11-26",
+          "monto": 423.51,
+          "metodo": "Transferencia",
+          "ref": "TR-1005",
+          "recibo": "PG-0002"
+        }
+      ]
+    },
+    {
+      "num": "F-5019",
+      "fecha": "2026-11-22",
+      "clienteId": 12,
+      "items": [
+        {
+          "sku": "P109",
+          "desc": "Detergente 1 kg",
+          "cant": 5,
+          "precio": 8.91,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-11-23",
+          "monto": 51.68,
+          "metodo": "Transferencia",
+          "ref": "R-2018",
+          "recibo": "PG-0011"
+        }
+      ]
+    },
+    {
+      "num": "F-5029",
+      "fecha": "2026-11-19",
+      "clienteId": 5,
+      "items": [
+        {
+          "sku": "P120",
+          "desc": "Servilletas x100",
+          "cant": 30,
+          "precio": 6.47,
+          "iva": 0,
+          "dto": 0
+        },
+        {
+          "sku": "P100",
+          "desc": "Harina de maíz 1 kg",
+          "cant": 6,
+          "precio": 6.6,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5011",
+      "fecha": "2026-11-19",
+      "clienteId": 9,
+      "items": [
+        {
+          "sku": "P109",
+          "desc": "Detergente 1 kg",
+          "cant": 21,
+          "precio": 8.91,
+          "iva": 16,
+          "dto": 5
+        },
+        {
+          "sku": "P101",
+          "desc": "Aceite vegetal 1 L",
+          "cant": 5,
+          "precio": 14.94,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 3,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-11-26",
+          "monto": 278.27,
+          "metodo": "Efectivo",
+          "ref": "R-2010",
+          "recibo": "PG-0005"
+        }
+      ]
+    },
+    {
+      "num": "F-5031",
+      "fecha": "2026-11-18",
+      "clienteId": 7,
+      "items": [
+        {
+          "sku": "P110",
+          "desc": "Papel higiénico x4",
+          "cant": 24,
+          "precio": 6.44,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P102",
+          "desc": "Arroz 1 kg",
+          "cant": 8,
+          "precio": 11.72,
+          "iva": 16,
+          "dto": 0
+        },
+        {
+          "sku": "P120",
+          "desc": "Servilletas x100",
+          "cant": 15,
+          "precio": 6.47,
+          "iva": 0,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-11-23",
+          "monto": 372.74,
+          "metodo": "Efectivo",
+          "ref": "R-2030",
+          "recibo": "PG-0017"
+        }
+      ]
+    },
+    {
+      "num": "F-5033",
+      "fecha": "2026-11-17",
+      "clienteId": 10,
+      "items": [
+        {
+          "sku": "P106",
+          "desc": "Atún en lata",
+          "cant": 29,
+          "precio": 7.2,
+          "iva": 16,
+          "dto": 0
+        },
+        {
+          "sku": "P100",
+          "desc": "Harina de maíz 1 kg",
+          "cant": 6,
+          "precio": 6.6,
+          "iva": 16,
+          "dto": 5
+        },
+        {
+          "sku": "P101",
+          "desc": "Aceite vegetal 1 L",
+          "cant": 22,
+          "precio": 14.94,
+          "iva": 8,
+          "dto": 5
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-11-23",
+          "monto": 623.07,
+          "metodo": "Efectivo",
+          "ref": "R-2032",
+          "recibo": "PG-0018"
+        }
+      ]
+    },
+    {
+      "num": "F-5025",
+      "fecha": "2026-11-16",
+      "clienteId": 2,
+      "items": [
+        {
+          "sku": "P118",
+          "desc": "Frijoles negros 500 g",
+          "cant": 35,
+          "precio": 6.72,
+          "iva": 16,
+          "dto": 5
+        },
+        {
+          "sku": "P107",
+          "desc": "Leche en polvo 400 g",
+          "cant": 26,
+          "precio": 19.21,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5044",
+      "fecha": "2026-11-15",
+      "clienteId": 2,
+      "items": [
+        {
+          "sku": "P100",
+          "desc": "Harina de maíz 1 kg",
+          "cant": 22,
+          "precio": 6.6,
+          "iva": 16,
+          "dto": 0
+        },
+        {
+          "sku": "P109",
+          "desc": "Detergente 1 kg",
+          "cant": 8,
+          "precio": 8.91,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 10,
+      "pagada": false
+    },
+    {
+      "num": "F-5042",
+      "fecha": "2026-11-14",
+      "clienteId": 6,
+      "items": [
+        {
+          "sku": "P115",
+          "desc": "Mayonesa 445 g",
+          "cant": 7,
+          "precio": 20.86,
+          "iva": 0,
+          "dto": 0
+        },
+        {
+          "sku": "P116",
+          "desc": "Galletas de soda",
+          "cant": 30,
+          "precio": 13.23,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-11-16",
+          "monto": 574.67,
+          "metodo": "Pago móvil",
+          "ref": "R-2041",
+          "recibo": "PG-0023"
+        }
+      ]
+    },
+    {
+      "num": "F-5037",
+      "fecha": "2026-11-13",
+      "clienteId": 5,
+      "items": [
+        {
+          "sku": "P101",
+          "desc": "Aceite vegetal 1 L",
+          "cant": 32,
+          "precio": 14.94,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P116",
+          "desc": "Galletas de soda",
+          "cant": 5,
+          "precio": 13.23,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-11-17",
+          "monto": 587.77,
+          "metodo": "Pago móvil",
+          "ref": "R-2036",
+          "recibo": "PG-0019"
+        }
+      ]
+    },
+    {
+      "num": "F-5003",
+      "fecha": "2026-11-13",
+      "clienteId": 4,
+      "items": [
+        {
+          "sku": "P116",
+          "desc": "Galletas de soda",
+          "cant": 19,
+          "precio": 13.23,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5008",
+      "fecha": "2026-11-12",
+      "clienteId": 14,
+      "items": [
+        {
+          "sku": "P110",
+          "desc": "Papel higiénico x4",
+          "cant": 36,
+          "precio": 6.44,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P117",
+          "desc": "Avena 400 g",
+          "cant": 38,
+          "precio": 18.75,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P104",
+          "desc": "Café molido 250 g",
+          "cant": 30,
+          "precio": 8.3,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 3,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-11-20",
+          "monto": 1269.47,
+          "metodo": "Efectivo",
+          "ref": "R-2007",
+          "recibo": "PG-0004"
+        }
+      ]
+    },
+    {
+      "num": "F-5024",
+      "fecha": "2026-11-11",
+      "clienteId": 4,
+      "items": [
+        {
+          "sku": "P117",
+          "desc": "Avena 400 g",
+          "cant": 39,
+          "precio": 18.75,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false,
+      "pagos": [
+        {
+          "fecha": "2026-11-13",
+          "monto": 315.9,
+          "metodo": "Transferencia",
+          "ref": "TR-1023",
+          "recibo": "PG-0013"
+        }
+      ]
+    },
+    {
+      "num": "F-5039",
+      "fecha": "2026-11-10",
+      "clienteId": 6,
+      "items": [
+        {
+          "sku": "P110",
+          "desc": "Papel higiénico x4",
+          "cant": 30,
+          "precio": 6.44,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 3,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-11-15",
+          "monto": 202.4,
+          "metodo": "Pago móvil",
+          "ref": "R-2038",
+          "recibo": "PG-0020"
+        }
+      ]
+    },
+    {
+      "num": "F-5010",
+      "fecha": "2026-11-10",
+      "clienteId": 1,
+      "items": [
+        {
+          "sku": "P112",
+          "desc": "Margarina 500 g",
+          "cant": 30,
+          "precio": 9.52,
+          "iva": 16,
+          "dto": 0
+        },
+        {
+          "sku": "P114",
+          "desc": "Salsa de tomate",
+          "cant": 40,
+          "precio": 17.51,
+          "iva": 0,
+          "dto": 0
+        },
+        {
+          "sku": "P123",
+          "desc": "Crema dental",
+          "cant": 30,
+          "precio": 7.06,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5030",
+      "fecha": "2026-11-09",
+      "clienteId": 5,
+      "items": [
+        {
+          "sku": "P103",
+          "desc": "Azúcar 1 kg",
+          "cant": 39,
+          "precio": 19.26,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P114",
+          "desc": "Salsa de tomate",
+          "cant": 30,
+          "precio": 17.51,
+          "iva": 0,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5027",
+      "fecha": "2026-11-07",
+      "clienteId": 4,
+      "items": [
+        {
+          "sku": "P100",
+          "desc": "Harina de maíz 1 kg",
+          "cant": 35,
+          "precio": 6.6,
+          "iva": 16,
+          "dto": 5
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-11-14",
+          "monto": 254.56,
+          "metodo": "Transferencia",
+          "ref": "R-2026",
+          "recibo": "PG-0015"
+        }
+      ]
+    },
+    {
+      "num": "F-5004",
+      "fecha": "2026-11-07",
+      "clienteId": 3,
+      "items": [
+        {
+          "sku": "P121",
+          "desc": "Bolsas de basura",
+          "cant": 6,
+          "precio": 2.08,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P122",
+          "desc": "Cepillo dental",
+          "cant": 2,
+          "precio": 19.04,
+          "iva": 16,
+          "dto": 5
+        },
+        {
+          "sku": "P109",
+          "desc": "Detergente 1 kg",
+          "cant": 2,
+          "precio": 8.91,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false,
+      "pagos": [
+        {
+          "fecha": "2026-11-09",
+          "monto": 30.45,
+          "metodo": "Transferencia",
+          "ref": "TR-1003",
+          "recibo": "PG-0001"
+        }
+      ]
+    },
+    {
+      "num": "F-5038",
+      "fecha": "2026-11-04",
+      "clienteId": 3,
+      "items": [
+        {
+          "sku": "P119",
+          "desc": "Lentejas 500 g",
+          "cant": 4,
+          "precio": 16.04,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P113",
+          "desc": "Sal 1 kg",
+          "cant": 27,
+          "precio": 8.28,
+          "iva": 8,
+          "dto": 5
+        },
+        {
+          "sku": "P102",
+          "desc": "Arroz 1 kg",
+          "cant": 18,
+          "precio": 11.72,
+          "iva": 16,
+          "dto": 5
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5013",
+      "fecha": "2026-10-31",
+      "clienteId": 12,
+      "items": [
+        {
+          "sku": "P104",
+          "desc": "Café molido 250 g",
+          "cant": 32,
+          "precio": 8.3,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false,
+      "pagos": [
+        {
+          "fecha": "2026-11-02",
+          "monto": 123.24,
+          "metodo": "Transferencia",
+          "ref": "TR-1012",
+          "recibo": "PG-0007"
+        }
+      ]
+    },
+    {
+      "num": "F-5023",
+      "fecha": "2026-10-26",
+      "clienteId": 1,
+      "items": [
+        {
+          "sku": "P116",
+          "desc": "Galletas de soda",
+          "cant": 3,
+          "precio": 13.23,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P123",
+          "desc": "Crema dental",
+          "cant": 35,
+          "precio": 7.06,
+          "iva": 16,
+          "dto": 0
+        },
+        {
+          "sku": "P113",
+          "desc": "Sal 1 kg",
+          "cant": 10,
+          "precio": 8.28,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5018",
+      "fecha": "2026-10-26",
+      "clienteId": 5,
+      "items": [
+        {
+          "sku": "P103",
+          "desc": "Azúcar 1 kg",
+          "cant": 10,
+          "precio": 19.26,
+          "iva": 8,
+          "dto": 5
+        },
+        {
+          "sku": "P108",
+          "desc": "Jabón de baño",
+          "cant": 27,
+          "precio": 19.49,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-10-28",
+          "monto": 808.03,
+          "metodo": "Transferencia",
+          "ref": "R-2017",
+          "recibo": "PG-0010"
+        }
+      ]
+    },
+    {
+      "num": "F-5022",
+      "fecha": "2026-10-21",
+      "clienteId": 1,
+      "items": [
+        {
+          "sku": "P119",
+          "desc": "Lentejas 500 g",
+          "cant": 29,
+          "precio": 16.04,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5007",
+      "fecha": "2026-10-17",
+      "clienteId": 10,
+      "items": [
+        {
+          "sku": "P115",
+          "desc": "Mayonesa 445 g",
+          "cant": 34,
+          "precio": 20.86,
+          "iva": 0,
+          "dto": 0
+        },
+        {
+          "sku": "P121",
+          "desc": "Bolsas de basura",
+          "cant": 4,
+          "precio": 2.08,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-10-25",
+          "monto": 718.23,
+          "metodo": "Pago móvil",
+          "ref": "R-2006",
+          "recibo": "PG-0003"
+        }
+      ]
+    },
+    {
+      "num": "F-5034",
+      "fecha": "2026-10-13",
+      "clienteId": 6,
+      "items": [
+        {
+          "sku": "P120",
+          "desc": "Servilletas x100",
+          "cant": 9,
+          "precio": 6.47,
+          "iva": 0,
+          "dto": 0
+        },
+        {
+          "sku": "P113",
+          "desc": "Sal 1 kg",
+          "cant": 18,
+          "precio": 8.28,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P109",
+          "desc": "Detergente 1 kg",
+          "cant": 24,
+          "precio": 8.91,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5035",
+      "fecha": "2026-10-11",
+      "clienteId": 13,
+      "items": [
+        {
+          "sku": "P123",
+          "desc": "Crema dental",
+          "cant": 38,
+          "precio": 7.06,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 5,
+      "pagada": false
+    },
+    {
+      "num": "F-5002",
+      "fecha": "2026-10-09",
+      "clienteId": 7,
+      "items": [
+        {
+          "sku": "P122",
+          "desc": "Cepillo dental",
+          "cant": 33,
+          "precio": 19.04,
+          "iva": 16,
+          "dto": 0
+        },
+        {
+          "sku": "P105",
+          "desc": "Pasta larga 500 g",
+          "cant": 33,
+          "precio": 19.74,
+          "iva": 8,
+          "dto": 5
+        },
+        {
+          "sku": "P121",
+          "desc": "Bolsas de basura",
+          "cant": 34,
+          "precio": 2.08,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5016",
+      "fecha": "2026-10-08",
+      "clienteId": 6,
+      "items": [
+        {
+          "sku": "P115",
+          "desc": "Mayonesa 445 g",
+          "cant": 36,
+          "precio": 20.86,
+          "iva": 0,
+          "dto": 0
+        },
+        {
+          "sku": "P119",
+          "desc": "Lentejas 500 g",
+          "cant": 10,
+          "precio": 16.04,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P111",
+          "desc": "Cloro 1 L",
+          "cant": 17,
+          "precio": 14.01,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-10-14",
+          "monto": 1200.47,
+          "metodo": "Efectivo",
+          "ref": "R-2015",
+          "recibo": "PG-0009"
+        }
+      ]
+    },
+    {
+      "num": "F-5014",
+      "fecha": "2026-10-02",
+      "clienteId": 12,
+      "items": [
+        {
+          "sku": "P121",
+          "desc": "Bolsas de basura",
+          "cant": 36,
+          "precio": 2.08,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5005",
+      "fecha": "2026-10-01",
+      "clienteId": 2,
+      "items": [
+        {
+          "sku": "P115",
+          "desc": "Mayonesa 445 g",
+          "cant": 2,
+          "precio": 20.86,
+          "iva": 0,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5040",
+      "fecha": "2026-09-24",
+      "clienteId": 10,
+      "items": [
+        {
+          "sku": "P122",
+          "desc": "Cepillo dental",
+          "cant": 5,
+          "precio": 19.04,
+          "iva": 16,
+          "dto": 5
+        }
+      ],
+      "dto": 0,
+      "pagada": false,
+      "pagos": [
+        {
+          "fecha": "2026-09-26",
+          "monto": 41.96,
+          "metodo": "Transferencia",
+          "ref": "TR-1039",
+          "recibo": "PG-0021"
+        }
+      ]
+    },
+    {
+      "num": "F-5017",
+      "fecha": "2026-09-19",
+      "clienteId": 5,
+      "items": [
+        {
+          "sku": "P106",
+          "desc": "Atún en lata",
+          "cant": 26,
+          "precio": 7.2,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5020",
+      "fecha": "2026-09-11",
+      "clienteId": 2,
+      "items": [
+        {
+          "sku": "P104",
+          "desc": "Café molido 250 g",
+          "cant": 26,
+          "precio": 8.3,
+          "iva": 16,
+          "dto": 0
+        },
+        {
+          "sku": "P118",
+          "desc": "Frijoles negros 500 g",
+          "cant": 33,
+          "precio": 6.72,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false
+    },
+    {
+      "num": "F-5043",
+      "fecha": "2026-09-09",
+      "clienteId": 6,
+      "items": [
+        {
+          "sku": "P115",
+          "desc": "Mayonesa 445 g",
+          "cant": 29,
+          "precio": 20.86,
+          "iva": 0,
+          "dto": 0
+        },
+        {
+          "sku": "P120",
+          "desc": "Servilletas x100",
+          "cant": 23,
+          "precio": 6.47,
+          "iva": 0,
+          "dto": 5
+        },
+        {
+          "sku": "P108",
+          "desc": "Jabón de baño",
+          "cant": 40,
+          "precio": 19.49,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-09-14",
+          "monto": 1650.65,
+          "metodo": "Transferencia",
+          "ref": "R-2042",
+          "recibo": "PG-0024"
+        }
+      ]
+    },
+    {
+      "num": "F-5015",
+      "fecha": "2026-09-03",
+      "clienteId": 1,
+      "items": [
+        {
+          "sku": "P106",
+          "desc": "Atún en lata",
+          "cant": 30,
+          "precio": 7.2,
+          "iva": 16,
+          "dto": 0
+        },
+        {
+          "sku": "P120",
+          "desc": "Servilletas x100",
+          "cant": 8,
+          "precio": 6.47,
+          "iva": 0,
+          "dto": 0
+        },
+        {
+          "sku": "P115",
+          "desc": "Mayonesa 445 g",
+          "cant": 34,
+          "precio": 20.86,
+          "iva": 0,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-09-04",
+          "monto": 1011.56,
+          "metodo": "Pago móvil",
+          "ref": "R-2014",
+          "recibo": "PG-0008"
+        }
+      ]
+    },
+    {
+      "num": "F-5012",
+      "fecha": "2026-08-25",
+      "clienteId": 1,
+      "items": [
+        {
+          "sku": "P118",
+          "desc": "Frijoles negros 500 g",
+          "cant": 14,
+          "precio": 6.72,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-08-31",
+          "monto": 109.13,
+          "metodo": "Pago móvil",
+          "ref": "R-2011",
+          "recibo": "PG-0006"
+        }
+      ]
+    },
+    {
+      "num": "F-5046",
+      "fecha": "2026-08-19",
+      "clienteId": 11,
+      "items": [
+        {
+          "sku": "P116",
+          "desc": "Galletas de soda",
+          "cant": 40,
+          "precio": 13.23,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false,
+      "pagos": [
+        {
+          "fecha": "2026-08-21",
+          "monto": 228.61,
+          "metodo": "Transferencia",
+          "ref": "TR-1045",
+          "recibo": "PG-0026"
+        }
+      ]
+    },
+    {
+      "num": "F-5021",
+      "fecha": "2026-08-19",
+      "clienteId": 11,
+      "items": [
+        {
+          "sku": "P123",
+          "desc": "Crema dental",
+          "cant": 13,
+          "precio": 7.06,
+          "iva": 16,
+          "dto": 0
+        },
+        {
+          "sku": "P100",
+          "desc": "Harina de maíz 1 kg",
+          "cant": 6,
+          "precio": 6.6,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": true,
+      "pagos": [
+        {
+          "fecha": "2026-08-24",
+          "monto": 152.4,
+          "metodo": "Efectivo",
+          "ref": "R-2020",
+          "recibo": "PG-0012"
+        }
+      ]
+    },
+    {
+      "num": "F-5026",
+      "fecha": "2026-08-13",
+      "clienteId": 10,
+      "items": [
+        {
+          "sku": "P113",
+          "desc": "Sal 1 kg",
+          "cant": 19,
+          "precio": 8.28,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P121",
+          "desc": "Bolsas de basura",
+          "cant": 39,
+          "precio": 2.08,
+          "iva": 8,
+          "dto": 0
+        }
+      ],
+      "dto": 0,
+      "pagada": false,
+      "pagos": [
+        {
+          "fecha": "2026-08-15",
+          "monto": 103.01,
+          "metodo": "Transferencia",
+          "ref": "TR-1025",
+          "recibo": "PG-0014"
+        }
+      ]
+    },
+    {
+      "num": "F-5001",
+      "fecha": "2026-07-29",
+      "clienteId": 6,
+      "items": [
+        {
+          "sku": "P117",
+          "desc": "Avena 400 g",
+          "cant": 37,
+          "precio": 18.75,
+          "iva": 8,
+          "dto": 0
+        },
+        {
+          "sku": "P123",
+          "desc": "Crema dental",
+          "cant": 19,
+          "precio": 7.06,
+          "iva": 16,
+          "dto": 0
+        }
+      ],
+      "dto": 5,
+      "pagada": false
+    }
+  ]
+}
