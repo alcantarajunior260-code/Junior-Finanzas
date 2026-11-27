@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-11-27T22:16:25.957Z",
+  "actualizado": "2026-11-27T22:18:10.018Z",
   "tasas": {
     "usd": 926.3592,
     "eur": 1016.86449384,
@@ -56,6 +56,19 @@
       "proveedorId": 1,
       "costo": 7.09,
       "precio": 13,
+      "iva": 0,
+      "stock": 0,
+      "minimo": 0,
+      "creado": "2026-11-27"
+    },
+    {
+      "sku": "240162",
+      "nombre": "Viceroy",
+      "categoria": "Cigarrillos",
+      "unidad": "Paquete",
+      "proveedorId": 1,
+      "costo": 14.05,
+      "precio": 17.3,
       "iva": 0,
       "stock": 0,
       "minimo": 0,
