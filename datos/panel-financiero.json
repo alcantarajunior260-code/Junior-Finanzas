@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-11-27T22:13:48.624Z",
+  "actualizado": "2026-11-27T22:16:25.957Z",
   "tasas": {
     "usd": 926.3592,
     "eur": 1016.86449384,
@@ -43,6 +43,19 @@
       "proveedorId": 1,
       "costo": 13.45,
       "precio": 16.56,
+      "iva": 0,
+      "stock": 0,
+      "minimo": 0,
+      "creado": "2026-11-27"
+    },
+    {
+      "sku": "2200159",
+      "nombre": "Pall Mall P20",
+      "categoria": "Cigarrillos",
+      "unidad": "Paquete",
+      "proveedorId": 1,
+      "costo": 7.09,
+      "precio": 13,
       "iva": 0,
       "stock": 0,
       "minimo": 0,
