@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-11-27T22:10:53.824Z",
+  "actualizado": "2026-11-27T22:13:48.624Z",
   "tasas": {
     "usd": 926.3592,
     "eur": 1016.86449384,
@@ -30,6 +30,19 @@
       "proveedorId": 1,
       "costo": 21.45,
       "precio": 26.4,
+      "iva": 0,
+      "stock": 0,
+      "minimo": 0,
+      "creado": "2026-11-27"
+    },
+    {
+      "sku": "2200162",
+      "nombre": "Belmont B10",
+      "categoria": "Cigarrillos",
+      "unidad": "Paquete",
+      "proveedorId": 1,
+      "costo": 13.45,
+      "precio": 16.56,
       "iva": 0,
       "stock": 0,
       "minimo": 0,
