@@ -1,14 +1,26 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-11-27T18:53:35.798Z",
+  "actualizado": "2026-11-27T22:05:14.491Z",
   "tasas": {
     "usd": 926.3592,
     "eur": 1016.86449384,
     "fecha": "2026-11-27",
     "fuente": "bcv.today (copia automática del BCV)"
   },
-  "proveedores": [],
+  "proveedores": [
+    {
+      "id": 1,
+      "nombre": "Distribuidora Venejugos 2015",
+      "rif": "J299415456",
+      "credito": 7,
+      "contacto": "Edgar ortuño",
+      "telefono": "",
+      "correo": "especialistacobranza1ml@gmail.com",
+      "direccion": "El limoncito",
+      "creado": "2026-11-27"
+    }
+  ],
   "productos": [],
   "compras": [],
   "clientes": [],
