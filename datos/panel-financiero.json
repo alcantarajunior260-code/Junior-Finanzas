@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-11-27T22:51:28.594Z",
+  "actualizado": "2026-11-29T22:21:30.986Z",
   "tasas": {
     "usd": 926.3592,
     "eur": 1016.86449384,
@@ -180,6 +180,14 @@
       "nombre": "Yili Villalba",
       "rif": "V000002",
       "creado": "2026-11-27"
+    },
+    {
+      "id": 4,
+      "nombre": "Dannelys Alcantara",
+      "rif": "V31838353",
+      "telefono": "04226410473",
+      "direccion": "Colinas del paraíso",
+      "creado": "2026-11-29"
     }
   ],
   "facturas": [
