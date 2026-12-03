@@ -1,11 +1,11 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-02T00:00:25.481Z",
+  "actualizado": "2026-12-03T13:09:32.083Z",
   "tasas": {
-    "usd": 930.0032,
-    "eur": 1012.5130839,
-    "fecha": "2026-12-01",
+    "usd": 932.0864,
+    "eur": 1012.29243472,
+    "fecha": "2026-12-02",
     "fuente": "bcv.today (copia automática del BCV)"
   },
   "proveedores": [
@@ -230,7 +230,7 @@
       "fecha": "2026-11-27",
       "clienteId": 2,
       "dto": 0,
-      "pagada": false,
+      "pagada": true,
       "items": [
         {
           "sku": "200162",
@@ -271,6 +271,13 @@
           "metodo": "Transferencia",
           "ref": "",
           "recibo": "PG-0003"
+        },
+        {
+          "fecha": "2026-12-03",
+          "monto": 55.53,
+          "metodo": "Transferencia",
+          "ref": "58302",
+          "recibo": "PG-0004"
         }
       ]
     },
