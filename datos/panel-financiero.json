@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-03T13:09:32.083Z",
+  "actualizado": "2026-12-03T13:10:27.821Z",
   "tasas": {
     "usd": 932.0864,
     "eur": 1012.29243472,
@@ -213,7 +213,7 @@
       "fecha": "2026-11-27",
       "clienteId": 3,
       "dto": 0,
-      "pagada": false,
+      "pagada": true,
       "items": [
         {
           "sku": "2200159",
@@ -222,6 +222,15 @@
           "precio": 13,
           "dto": 0,
           "iva": 0
+        }
+      ],
+      "pagos": [
+        {
+          "fecha": "2026-12-03",
+          "monto": 13,
+          "metodo": "Transferencia",
+          "ref": "12321",
+          "recibo": "PG-0005"
         }
       ]
     },
