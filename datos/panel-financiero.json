@@ -1,11 +1,11 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-03T13:10:27.821Z",
+  "actualizado": "2026-12-03T21:17:17.002Z",
   "tasas": {
-    "usd": 932.0864,
-    "eur": 1012.29243472,
-    "fecha": "2026-12-02",
+    "usd": 934.2954,
+    "eur": 1014.6634903,
+    "fecha": "2026-12-03",
     "fuente": "bcv.today (copia automática del BCV)"
   },
   "proveedores": [
@@ -54,10 +54,10 @@
       "categoria": "Cigarrillos",
       "unidad": "Paquete",
       "proveedorId": 1,
-      "costo": 6.97,
+      "costo": 8.11,
       "precio": 13,
       "iva": 0,
-      "stock": 4,
+      "stock": 7,
       "minimo": 0,
       "creado": "2026-11-27"
     },
@@ -83,7 +83,7 @@
       "costo": 13.67,
       "precio": 17.1,
       "iva": 0,
-      "stock": 0,
+      "stock": 5,
       "minimo": 0,
       "creado": "2026-11-27"
     },
@@ -109,7 +109,7 @@
       "costo": 11.43,
       "precio": 14.3,
       "iva": 0,
-      "stock": 1,
+      "stock": 4,
       "minimo": 0,
       "creado": "2026-11-27"
     }
@@ -148,6 +148,36 @@
           "nombre": "Consul",
           "cant": 3,
           "costo": 11.43,
+          "iva": 0
+        },
+        {
+          "sku": "250163",
+          "nombre": "Universal uni20",
+          "cant": 5,
+          "costo": 13.67,
+          "iva": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "fecha": "2026-12-03",
+      "proveedorId": 1,
+      "proveedor": "Distribuidora Venejugos 2015",
+      "factura": "284018",
+      "items": [
+        {
+          "sku": "290178",
+          "nombre": "Consul",
+          "cant": 3,
+          "costo": 11.43,
+          "iva": 0
+        },
+        {
+          "sku": "2200159",
+          "nombre": "Pall Mall P20",
+          "cant": 3,
+          "costo": 8.11,
           "iva": 0
         },
         {
