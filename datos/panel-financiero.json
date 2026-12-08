@@ -1,11 +1,11 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-03T21:23:33.317Z",
+  "actualizado": "2026-12-08T02:42:35.467Z",
   "tasas": {
-    "usd": 934.2954,
-    "eur": 1014.6634903,
-    "fecha": "2026-12-03",
+    "usd": 936.3518,
+    "eur": 1013.25437333,
+    "fecha": "2026-12-07",
     "fuente": "bcv.today (copia automática del BCV)"
   },
   "proveedores": [
@@ -285,6 +285,15 @@
           "precio": 13,
           "dto": 0,
           "iva": 0
+        }
+      ],
+      "pagos": [
+        {
+          "fecha": "2026-12-07",
+          "monto": 5,
+          "metodo": "Transferencia",
+          "ref": "1521",
+          "recibo": "PG-0006"
         }
       ]
     },
