@@ -1,11 +1,11 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-08T02:43:51.257Z",
+  "actualizado": "2026-12-09T23:01:09.928Z",
   "tasas": {
-    "usd": 936.3518,
-    "eur": 1013.25437333,
-    "fecha": "2026-12-07",
+    "usd": 937.3539,
+    "eur": 1017.33830828,
+    "fecha": "2026-12-09",
     "fuente": "bcv.today (copia automática del BCV)"
   },
   "proveedores": [
@@ -260,7 +260,7 @@
       "fecha": "2026-12-03",
       "clienteId": 2,
       "dto": 0,
-      "pagada": false,
+      "pagada": true,
       "items": [
         {
           "sku": "290178",
@@ -285,6 +285,15 @@
           "precio": 17.1,
           "dto": 0,
           "iva": 0
+        }
+      ],
+      "pagos": [
+        {
+          "fecha": "2026-12-08",
+          "monto": 140.1,
+          "metodo": "Transferencia",
+          "ref": "Sagsr4",
+          "recibo": "PG-0007"
         }
       ]
     },
