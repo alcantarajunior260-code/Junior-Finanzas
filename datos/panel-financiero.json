@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-09T23:03:32.782Z",
+  "actualizado": "2026-12-09T23:16:10.104Z",
   "tasas": {
     "usd": 937.3539,
     "eur": 1017.33830828,
@@ -319,7 +319,7 @@
       "fecha": "2026-11-29",
       "clienteId": 4,
       "dto": 0,
-      "pagada": false,
+      "pagada": true,
       "items": [
         {
           "sku": "2200159",
@@ -344,6 +344,13 @@
           "metodo": "Transferencia",
           "ref": "12321",
           "recibo": "PG-0008"
+        },
+        {
+          "fecha": "2026-12-09",
+          "monto": 3,
+          "metodo": "Transferencia",
+          "ref": "12wqwe",
+          "recibo": "PG-0009"
         }
       ]
     },
