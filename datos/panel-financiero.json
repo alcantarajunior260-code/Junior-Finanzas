@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-12T01:27:33.441Z",
+  "actualizado": "2026-12-12T01:28:46.896Z",
   "tasas": {
     "usd": 939.3233,
     "eur": 1014.03707528,
@@ -282,6 +282,15 @@
           "precio": 13,
           "dto": 0,
           "iva": 0
+        }
+      ],
+      "pagos": [
+        {
+          "fecha": "2026-12-11",
+          "monto": 5,
+          "metodo": "Divisas",
+          "ref": "001",
+          "recibo": "PG-0011"
         }
       ]
     },
