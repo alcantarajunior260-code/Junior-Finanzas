@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-11T23:28:30.964Z",
+  "actualizado": "2026-12-12T01:25:43.296Z",
   "tasas": {
     "usd": 939.3233,
     "eur": 1014.03707528,
@@ -257,6 +257,14 @@
       "telefono": "04226410473",
       "direccion": "Colinas del paraíso",
       "creado": "2026-11-29"
+    },
+    {
+      "id": 5,
+      "nombre": "José Gregorio",
+      "rif": "V20027946",
+      "telefono": "04129287934",
+      "direccion": "Colinas del paraíso terraza C",
+      "creado": "2026-12-11"
     }
   ],
   "facturas": [
