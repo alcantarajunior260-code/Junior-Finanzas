@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-12T01:25:43.296Z",
+  "actualizado": "2026-12-12T01:27:33.441Z",
   "tasas": {
     "usd": 939.3233,
     "eur": 1014.03707528,
@@ -57,7 +57,7 @@
       "costo": 8.11,
       "precio": 13,
       "iva": 0,
-      "stock": 1,
+      "stock": 0,
       "minimo": 0,
       "creado": "2026-11-27"
     },
@@ -268,6 +268,23 @@
     }
   ],
   "facturas": [
+    {
+      "num": "F-11",
+      "fecha": "2026-12-11",
+      "clienteId": 5,
+      "dto": 0,
+      "pagada": false,
+      "items": [
+        {
+          "sku": "2200159",
+          "desc": "Pall Mall P20",
+          "cant": 1,
+          "precio": 13,
+          "dto": 0,
+          "iva": 0
+        }
+      ]
+    },
     {
       "num": "F-10",
       "fecha": "2026-12-11",
