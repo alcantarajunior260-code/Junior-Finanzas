@@ -1,11 +1,11 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-16T23:02:41.982Z",
+  "actualizado": "2026-12-20T15:34:42.910Z",
   "tasas": {
-    "usd": 939.7554,
-    "eur": 1009.71079197,
-    "fecha": "2026-12-16",
+    "usd": 940.7704,
+    "eur": 1006.78425896,
+    "fecha": "2026-12-18",
     "fuente": "bcv.today (copia automática del BCV)"
   },
   "proveedores": [
@@ -273,7 +273,7 @@
       "fecha": "2026-12-11",
       "clienteId": 5,
       "dto": 0,
-      "pagada": false,
+      "pagada": true,
       "items": [
         {
           "sku": "2200159",
@@ -291,6 +291,13 @@
           "metodo": "Divisas",
           "ref": "001",
           "recibo": "PG-0011"
+        },
+        {
+          "fecha": "2026-12-20",
+          "monto": 8,
+          "metodo": "Transferencia",
+          "ref": "42312",
+          "recibo": "PG-0016"
         }
       ]
     },
