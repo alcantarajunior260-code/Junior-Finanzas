@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-20T15:34:42.910Z",
+  "actualizado": "2026-12-20T15:35:12.631Z",
   "tasas": {
     "usd": 940.7704,
     "eur": 1006.78425896,
@@ -306,7 +306,7 @@
       "fecha": "2026-12-11",
       "clienteId": 2,
       "dto": 0,
-      "pagada": false,
+      "pagada": true,
       "items": [
         {
           "sku": "290178",
@@ -323,6 +323,15 @@
           "precio": 17.1,
           "dto": 0,
           "iva": 0
+        }
+      ],
+      "pagos": [
+        {
+          "fecha": "2026-12-20",
+          "monto": 128.4,
+          "metodo": "Transferencia",
+          "ref": "198723",
+          "recibo": "PG-0017"
         }
       ]
     },
