@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-20T15:35:12.631Z",
+  "actualizado": "2026-12-20T15:36:29.745Z",
   "tasas": {
     "usd": 940.7704,
     "eur": 1006.78425896,
@@ -392,6 +392,13 @@
           "metodo": "Transferencia",
           "ref": "121234",
           "recibo": "PG-0014"
+        },
+        {
+          "fecha": "2026-12-20",
+          "monto": 5,
+          "metodo": "Transferencia",
+          "ref": "591924",
+          "recibo": "PG-0018"
         }
       ]
     },
