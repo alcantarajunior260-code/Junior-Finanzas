@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-21T16:24:54.040Z",
+  "actualizado": "2026-12-21T16:52:20.936Z",
   "tasas": {
     "usd": 947.4028,
     "eur": 1011.44722928,
@@ -109,7 +109,7 @@
       "costo": 11.43,
       "precio": 14.3,
       "iva": 0,
-      "stock": 2,
+      "stock": 4,
       "minimo": 0,
       "creado": "2026-11-27"
     }
