@@ -1,7 +1,7 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-29T20:23:14.060Z",
+  "actualizado": "2026-12-29T20:24:03.990Z",
   "tasas": {
     "usd": 950.0484,
     "eur": 1013.55913554,
@@ -439,6 +439,15 @@
           "precio": 14.3,
           "dto": 0,
           "iva": 0
+        }
+      ],
+      "pagos": [
+        {
+          "fecha": "2026-12-29",
+          "monto": 22.6,
+          "metodo": "Transferencia",
+          "ref": "127165",
+          "recibo": "PG-0026"
         }
       ]
     },
