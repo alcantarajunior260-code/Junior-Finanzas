@@ -1,11 +1,11 @@
 {
   "formato": "panel-financiero",
   "version": 2,
-  "actualizado": "2026-12-29T20:24:03.990Z",
+  "actualizado": "2026-12-31T00:30:30.850Z",
   "tasas": {
-    "usd": 950.0484,
-    "eur": 1013.55913554,
-    "fecha": "2026-12-29",
+    "usd": 950.6469,
+    "eur": 1014.42580052,
+    "fecha": "2026-12-30",
     "fuente": "bcv.today (copia automática del BCV)"
   },
   "proveedores": [
@@ -83,7 +83,7 @@
       "costo": 13.67,
       "precio": 17.1,
       "iva": 0,
-      "stock": 0,
+      "stock": 5,
       "minimo": 0,
       "creado": "2026-11-27"
     },
@@ -109,7 +109,7 @@
       "costo": 11.43,
       "precio": 14.3,
       "iva": 0,
-      "stock": 0,
+      "stock": 5,
       "minimo": 0,
       "creado": "2026-11-27"
     }
@@ -269,6 +269,29 @@
           "sku": "290178",
           "nombre": "Consul",
           "cant": 3,
+          "costo": 11.43,
+          "iva": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "fecha": "2026-12-30",
+      "proveedorId": 1,
+      "proveedor": "Distribuidora Venejugos 2015",
+      "factura": "1827353",
+      "items": [
+        {
+          "sku": "250163",
+          "nombre": "Universal uni20",
+          "cant": 5,
+          "costo": 13.67,
+          "iva": 0
+        },
+        {
+          "sku": "290178",
+          "nombre": "Consul",
+          "cant": 5,
           "costo": 11.43,
           "iva": 0
         }
